@@ -9,17 +9,17 @@
 |---|---|
 | 解释器 | Python 3.12.10（`.venv/`） |
 | 依赖 | httpx 0.29.0 / pydantic 2.14.4 / pytest 9.2.0 / pytest-asyncio 1.5.0 / PyYAML 6.0.5 |
-| 仓库根 | `C:\Users\lihua\WorkBuddy\2026-12-27-11-01-09\outputs\fde-playbook` |
+| 仓库根 | `D:\work\workspace\fde-playbook` |
 
 **Git Bash**
 ```bash
-cd /c/Users/lihua/WorkBuddy/2026-12-27-11-01-09/outputs/fde-playbook
+cd /d/work/workspace/fde-playbook
 source .venv/Scripts/activate
 python -m pytest notes/py101/test_ex1_types.py -q
 ```
 **PowerShell 7**
 ```powershell
-cd C:\Users\lihua\WorkBuddy\2026-12-27-11-01-09\outputs\fde-playbook
+cd D:\work\workspace\fde-playbook
 .venv\Scripts\Activate.ps1
 python -m pytest notes\py101\test_ex1_types.py -q
 ```
